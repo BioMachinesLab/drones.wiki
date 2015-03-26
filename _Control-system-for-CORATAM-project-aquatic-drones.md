@@ -1,4 +1,4 @@
-=The CORATAM and HANCAD projects=
+#The CORATAM and HANCAD projects
 
 The sea represents one of Portugal’s main resources. Novel ways of exploring and exploiting maritime opportunities are of particular interest given the proposed expansion of Portugal’s continental shelf.
 
@@ -10,7 +10,9 @@ On the current prototype, identified with as Prototype V, we already equipped it
 
 In this repository, you can find our code that runs both on the RaspberryPi for the drone's autonomous control, and on a remote computer for monitoring or sending commands. More information can be found at [http://biomachineslab.com](http://biomachineslab.com).
 
-[![ScreenShot](https://youtu.be/U68stGztNWA)](http://www.youtube.com/watch?v=U68stGztNWA)
+[![ScreenShot](http://img.youtube.com/vi/U68stGztNWA/0.jpg)](https://youtu.be/U68stGztNWA)
+
+
 [![ScreenShot]<wiki:video url="http://www.youtube.com/watch?v=U68stGztNWA"/>
 
 <wiki:video url="http://www.youtube.com/watch?v=2bq_40mxUCY"/>
