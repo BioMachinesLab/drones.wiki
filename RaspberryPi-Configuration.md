@@ -4,7 +4,7 @@ This wiki page aggregrates the configurations need to be made on a standard [Ras
 
 ***
 
-#Initial Configurations
+##Initial Configurations
 
 **1** - Launch raspberry configuration tool using _sudo raspi-config_ (in case it is the first boot of the OS, the configuration tool will be shown automatically) and make the following configurations:
 * Expand filesystem
@@ -120,7 +120,7 @@ kern.*                          -/var/log/kern.log
 
 **10** - In order to decrease log growth and increase boot velocity, change the system loglevel to 4 (KERN_WARNING) by addind _ loglevel=4_ on _/boot/cmdline.txt_, after _rootfstype=ext4_.
 
-## Reference
+### Reference
 * [Setting up the r.Pi](https://rcptr.wordpress.com/2014/03/01/setting-up-rpi/)
 * [84 MB Minimal Raspbian ARMHF Image for Raspberry Pi](http://www.cnx-software.com/2012/07/31/84-mb-minimal-raspbian-armhf-image-for-raspberry-pi/)
 * [How to uninstall X Server and Desktop Manager when running as headless server?](http://raspberrypi.stackexchange.com/a/19490)
@@ -130,20 +130,20 @@ kern.*                          -/var/log/kern.log
 
 ***
 
-# SSH Server Configurations
+## SSH Server Configurations
 **1** - On file _/etc/ssh/sshd_config_ make the following changes (using an editor like nano or vim. Do not forget to edit as super user - using sudo):
  * Uncomment line regarding the use of public keys (_AuthorizedKeysFile     %h/.ssh/authorized_keys_)
  * Uncomment line regarding GSSAPI Authentication (_GSSAPIAuthentication no_) in order to remove lag from ssh login
  * Add _UseDNS no_ on the end of the file
 **2** - Create the _authorized_keys file_ (using _mkdir ~/.ssh/ && touch ~/.ssh/authorized_keys_) and put your SSH public key in the file.
 
-## Reference
+### Reference
 * [What is the point of SSHD UsedDNS](http://unix.stackexchange.com/questions/56941/what-is-the-point-of-sshd-usedns-option)
 
 ***
 
-# Network Configurations
-## Basic Network Configurations
+## Network Configurations
+### Basic Network Configurations
 
 **1** - Disable IPv6 *(Run _sudo -i_ command first or you won't be able to run the following commands successfully. Run _exit_ command at the end)*:
 ```sh
@@ -195,7 +195,7 @@ nameserver 193.136.188.249
 sudo mv /usr/share/dbus-1/system-services/fi.epitest.hostap.WPASupplicant.service ~/
 ```
 
-# Hostapd Configuration Option (create an access point)
+## Hostapd Configuration Option (create an access point)
 **1** - If not installed yet (on initial configurations), install _hostapd_. Then, create file _/etc/hostapd/hostapd.conf_ and put inside the following:
 *TO-DO: verificar outros parâmetros existentes e ver se conseguimos configurar o beacon*
 ```sh
@@ -216,7 +216,7 @@ macaddr_acl=0
 
 **3** - Add _hostapd -B /etc/hostapd/hostapd.conf_ to your _/etc/rc.local_ file (before the script related with showing the IP address), in order to create the ad-hoc network on boot. Make also sure that _hostapd_ is not in none of run levels call, by running _sudo update-rc.d -f hostapd remove_.
 
-# rc.local configuration (create an ad-hoc network)
+## rc.local configuration (create an ad-hoc network)
 
 **1** - If you prefer to use an ad-hoc network, the configuration get much simpler than the previously presented one. For that purpose, add the following to _/etc/rc.local_:
 ```sh
@@ -248,7 +248,7 @@ iface wlan0 inet manual
 iface default inet dhcp
 ```
 
-# DHCP Server Configuration
+## DHCP Server Configuration
 **1** - Considering that you already installed the _isc-dhcp-server_, backup the _/etc/dhcp/dhcpd.conf_ file (using the _sudo cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.backup_) and replace the _/etc/dhcp/dhcpd.conf_ content with the following:
 ```sh
 ddns-update-style none;
@@ -303,7 +303,7 @@ fi
 exit 0
 ```
 
-## Reference
+### Reference
 * [Man Page](http://manpages.ubuntu.com/manpages/precise/man5/interfaces.5.html /etc/network/interfaces)
 * [WiFi access point with Raspberry Pi](http://itsacleanmachine.blogspot.pt/2013/02/wifi-access-point-with-raspberry-pi.html)
 * [Setting up a Raspberry Pi as a WiFi access point](https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/install-software)
@@ -313,8 +313,8 @@ exit 0
 
 ***
 
-# Hardware Interfaces, Buses, Initialization Scrips Configurations
-## Installing Servoblaster
+## Hardware Interfaces, Buses, Initialization Scrips Configurations
+### Installing Servoblaster
 In order to install servoblaster, you need to run first clone the project from github and compile the packages:
 ```sh
 mkdir -p ~/scripts/c && cd ~/scripts/c
@@ -334,7 +334,7 @@ echo 0=150 > /dev/servoblaster
 echo 1=150 > /dev/servoblaster
 ```
 
-# Installing WiringPi
+## Installing WiringPi
 
 In order to install WiringPi, you need to run first clone the project from GitHub and then build it:
 ```sh
@@ -345,7 +345,7 @@ git pull origin
 ./build
 ```
 
-# Installing Java and Pi4J
+## Installing Java and Pi4J
 Installation and configuration of Java is as simple as:
 ```sh
 sudo apt-get install --yes openjdk-7-jdk
@@ -359,7 +359,7 @@ Installation of Pi4J is as simple as:
 curl -s get.pi4j.com | sudo bash
 ```
 
-# Enable I2C
+## Enable I2C
 For use and debug of I2C, you should install _i2c-tools_ (if not done previously on initial configurations).
 After, you should configure the I2C kernel modules to be loaded on boot, adding the following lines to the end of _/etc/modules_:
 ```sh
@@ -381,7 +381,7 @@ dtparam=i2c_arm=on
 
 Last, reboot the system (_sudo reboot_), and if everything was correctly configures, you should be able to test I2C bus by using _sudo i2cdetect -y 1_ command (which lists the devices on I2C bus, if any is connected).
 
-# Initialization Scripts
+## Initialization Scripts
 *TO-DO: missing information about the system initialization script - status led*
 
 rc.local
@@ -394,7 +394,7 @@ echo "Starting shutdown button deamon...."
 #/home/pi/scripts/c/SystemStatusAndHaltHook
 ```
 
-## Reference
+### Reference
 
 * [Servoblaster Readme](https://github.com/richardghirst/PiBits/blob/master/ServoBlaster/README.txt)
 * [WiringPi Installation](http://wiringpi.com/download-and-install/)
@@ -405,7 +405,7 @@ echo "Starting shutdown button deamon...."
 
 ***
 
-# Other Configurations
+## Other Configurations
 In order to increase the User-Machine interface quality, there are some "hacks" to be made:
  * To display system information on login, replace the _~/.profile_ content by:
 ```sh
@@ -446,7 +446,7 @@ PS1='\[\e[0;31m\]\u@\h \[\e[m\]\e[1;34m\]\w\e[m\]\[\e[0;31m\] $ \[\e[m\]\[\e[0;3
 
 * You can enable CGroups by adding _cgroup_enable=memory_ before _elevator=deadline_, in _/boot/cmdline.txt_ file.
 
-## Reference
+### Reference
 * [Colorizing Bash](http://www.tldp.org/LDP/abs/html/colorizing.html)
 * [Color Configurations on Bash Prompt](https://wiki.archlinux.org/index.php/Color_Bash_Prompt)
 * [Removing Unwanted Startup Debian Files or Services](http://theos.in/desktop-linux/removing-unwanted-startup-debian-files-or-services/)
