@@ -1,4 +1,4 @@
-#Thymio Raspberry Configuration Instructions
+#Thymio II Raspberry Configuration Instructions
 
 This wiki page aggregrates the configurations need to be made on a standard [Raspbian OS image](http://www.raspberrypi.org/downloads/), in order to get the raspberry operative system usable on our project (considering the use of a Raspberry B 512Mb or Raspberry 2).
 
@@ -378,24 +378,6 @@ exit 0
 
 ## Hardware Interfaces, Buses, Initialization Scrips Configurations
 
-## Installing D-Bus
-
-In order to install D-Bus run the following command:
-```sh
-sudo apt-get install dbus-*dev
-```
-
-##Installing Aseba
-
-**1** - Download Aseba program, by running the following command:
-```sh
-wget https://aseba.wikidot.com/local--files/en:linuxinstall/aseba_1.3.3_armhf.deb
-```
-
-**2** -
-
-**6** -
-
 ## Installing WiringPi
 
 In order to install WiringPi, you need to run first clone the project from GitHub and then build it:
@@ -410,7 +392,7 @@ git pull origin
 ## Installing Java and Pi4J
 Installation and configuration of Java is as simple as:
 ```sh
-echo "export JAVA_HOME=\""/usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt"" >> ~/.bashrc
+echo "export JAVA_HOME=\"/usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt"" >> ~/.bashrc
 echo "export PATH=$PATH:$JAVA_HOME/bin" >> ~/.bashrc
 echo "export CLASSPATH=/home/pi/RaspberryController/bin:/home/pi/CommonInterface/bin:/home/pi/Behaviors/bin:.:/home/pi/RaspberryController/lib/joda-time-2.4.jar:/opt/pi4j/lib/pi4j-core.jar:/opt/pi4j/lib/pi4j-device.jar:/opt/pi4j/lib/pi4j-gpio-extension.jar:/opt/pi4j/lib/pi4j-service.jar:/home/pi/CommonInterface/jcoord-1.0.jar:/home/pi/RaspberryController/lib/libdbus-java-2.7.jar:/home/pi/RaspberryController/lib/cgi-0.6.jar:/home/pi/RaspberryController/lib/dbus-java-bin-2.7.jar:/home/pi/RaspberryController/lib/dbus-java-viewer-2.7.jar:/home/pi/RaspberryController/lib/debug-disable-1.1.jar:/home/pi/RaspberryController/lib/debug-enable-1.1.jar:/home/pi/RaspberryController/lib/hexdump-0.2.jar:/home/pi/RaspberryController/lib/io-0.1.jar:/home/pi/RaspberryController/lib/unix-0.5.jar" >> ~/.bashrc
 ```
@@ -420,27 +402,57 @@ Installation of Pi4J is as simple as:
 curl -s get.pi4j.com | sudo bash
 ```
 
-## Initialization Scripts
+## Installing D-Bus
 
-rc.local
+In order to install D-Bus run the following command:
 ```sh
-#/home/pi/scripts/shell/print_wlan0_status.sh
-#/home/pi/scripts/shell/print_wlan0_status_v2.sh
+sudo apt-get install dbus-*dev
+```
 
-echo "Starting shutdown button deamon...."
-#/home/pi/scripts/c/ShutdownButtonHook
-#/home/pi/scripts/c/SystemStatusAndHaltHook
+##Installing Aseba
+
+**1** - Download Aseba program, by running the following command:
+```sh
+wget https://aseba.wikidot.com/local--files/en:linuxinstall/aseba_1.3.3_armhf.deb
+```
+
+**2** - Install Aseba with the command:
+```sh
+sudo dpkg -i aseba_1.3.1_armhf.deb
+```
+
+**3** - Some packages may be missing, they have to be installed with the following command:
+```sh
+sudo apt-get -f install
+```
+
+##Installing Libmatthew libraries 
+
+**1** - Download Libmatthew libraries, by running the following command:
+```sh
+wget http://pkgs.fedoraproject.org/repo/pkgs/libmatthew-java/libmatthew-java-0.8.tar.gz/8455b8751083ce25c99c2840609271f5/libmatthew-java-0.8.tar.gz
+```
+
+**2** - Extract the .tar file content, with the command:
+```sh
+tar -xvf libmatthew-java-0.8.tar.gz
+```
+
+**3** - Install the Libmatthew libraries, by running the following commands:
+```sh
+cd libmatthew-java-0.8
+make
+sudo make install
 ```
 
 ### Reference
 
-* [Servoblaster Readme](https://github.com/richardghirst/PiBits/blob/master/ServoBlaster/README.txt)
 * [WiringPi Installation](http://wiringpi.com/download-and-install/)
 * [RPI Java JDK Instalation](http://elinux.org/RPi_Java_JDK_Installation)
 * [Pi4J Page](http://pi4j.com/)
 * [JavaDoc](http://pi4j.com/apidocs/index.html Pi4J)
-* [Configuring I2C](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
-
+* [D-Bus](http://www.freedesktop.org/wiki/Software/dbus/)
+* [Aseba](https://aseba.wikidot.com/en:thymioexplorer#toc11)
 ***
 
 ## Other Configurations
@@ -488,3 +500,21 @@ PS1='\[\e[0;31m\]\u@\h \[\e[m\]\e[1;34m\]\w\e[m\]\[\e[0;31m\] $ \[\e[m\]\[\e[0;3
 * [Colorizing Bash](http://www.tldp.org/LDP/abs/html/colorizing.html)
 * [Color Configurations on Bash Prompt](https://wiki.archlinux.org/index.php/Color_Bash_Prompt)
 * [Removing Unwanted Startup Debian Files or Services](http://theos.in/desktop-linux/removing-unwanted-startup-debian-files-or-services/)
+
+##Controlling Thymio II robot
+
+**1** - At this point you should be able to control the thymio through raspberry. In order to be able to start D-Bus on raspberry with X11 you have to access the Raspberry with the following command:
+```sh
+ssh -X pi@PI_ADDRESS
+```
+
+**2** - To start aseba in order to communicate with the thymio II you need to run the command:
+```sh
+asebamedulla "ser:name=Thymio-II" &
+export DISPLAY=localhost:10.0
+```
+
+**3** - Transfer the code that you want to run to the Raspberry and run it. If you decide to use Java code for controlling the thymio II don't forget to use the command:
+```sh
+java -Djava.library.path=/usr/local/lib/jni/ -jar FILE_NAME.jar
+```
