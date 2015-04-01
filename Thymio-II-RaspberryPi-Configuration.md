@@ -453,7 +453,6 @@ sudo make install
 * [JavaDoc](http://pi4j.com/apidocs/index.html Pi4J)
 * [D-Bus](http://www.freedesktop.org/wiki/Software/dbus/)
 * [Aseba](https://aseba.wikidot.com/en:thymioexplorer#toc11)
-***
 
 ## Other Configurations
 In order to increase the User-Machine interface quality, there are some "hacks" to be made:
