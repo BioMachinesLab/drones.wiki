@@ -119,5 +119,3 @@ kern.*                          -/var/log/kern.log
 * [Minimalist Raspberry Pi Server Image](http://www.richardsramblings.com/2013/02/minimalist-raspberry-pi-server-image/)
 * [Controlling log files on the Raspberry Pi (using logrotate)](http://kiros.co.uk/blog/controlling-log-files-on-the-raspberry-pi-using-logrotate/)
 * [Kernel Parameters](https://www.kernel.org/doc/Documentation/kernel-parameters.txt)
-
-***
