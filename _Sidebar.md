@@ -4,7 +4,7 @@
     * [SSH Server Configurations](https://github.com/BioMachinesLab/drones/wiki/SSH-Server-Configuration)
     * Network Configurations]
         * [Basic Network Configurations](https://github.com/BioMachinesLab/drones/wiki/Basic-Network-Configurations)
-            * [Hostapd Configuration Option (create an access point)](about:blank)
+            * [Hostapd Configuration Option] (https://github.com/BioMachinesLab/drones/wiki/Hostapd-Configuration-Option-(create-an-access-point))
             * [rc.local configuration (create an ad-hoc network)](about:blank)
         * [DHCP Server Configuration]()
     * [Hardware Interfaces, Buses, Initialization Scrips Configurations](about:blank)
