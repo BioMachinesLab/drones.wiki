@@ -43,7 +43,7 @@ nameserver 10.19.90.11
 nameserver 193.136.188.249
 ```
 
-**5** - As wisely suggested by Adafruit in [https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/install-software#extra-removing-wpa-supplicant here], run the following command:
+**5** - As wisely suggested by Adafruit in [here](https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/install-software#extra-removing-wpa-supplicant), run the following command:
 ```sh
 sudo mv /usr/share/dbus-1/system-services/fi.epitest.hostap.WPASupplicant.service ~/
 ```
