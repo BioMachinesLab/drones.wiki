@@ -1,5 +1,3 @@
-## The CORATAM and HANCAD projects
-
 The sea represents one of Portugal’s main resources. Novel ways of exploring and exploiting maritime opportunities are of particular interest given the proposed expansion of Portugal’s continental shelf.
 
 Land-based and air-based swarm robotics systems have been subjected to an extensive study but, that reality does not hold true for swarms in an aquatic envirnments, mainly because it is an environment where tasks are usually expensive to conduct, due to all the operational requesists of support crews and manned vehicles. We prupose an alternative approach, using *collectives of relatively simple and inexpensive aquatic drones* (swarms). This alternative approach, in which drones are easily replaceable, has a high potential of applicability on essential tasks such as prospecting sites for aquaculture, environmental monitoring, sea life localization, bridges inspection, sea border patrolling, and so on. Many of these tasks require distributed sensing, scalability, and robustness to faults, which can be facilitated by collectives of robots with decentralized control based on principles of self-organization.
@@ -10,9 +8,3 @@ On the current prototype, identified with as Prototype VI, we already equipped i
 
 In this repository, you can find two different configurations the RaspberryPi control system: one for the RaspberryPi deployed on aquatic drone's, and a second deployed on the terrestrial version of the drones, consisting on a Thymio II [Thymio II Webpage](https://aseba.wikidot.com/en:thymio) controlled by a RaspberryPi.
 In both cases the systems is complemented by a remote console running on computer, used for monitoring purpose or sending commands. More information can be found at [http://biomachineslab.com](http://biomachineslab.com).
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=U68stGztNWA" target="_blank">
-<img src="http://img.youtube.com/vi/U68stGztNWA/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
-<wiki:video url="http://www.youtube.com/watch?v=U68stGztNWA"/>
-<wiki:video url="http://www.youtube.com/watch?v=2bq_40mxUCY"/>
