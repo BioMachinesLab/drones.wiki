@@ -8,7 +8,7 @@
             * [Hostapd Configuration Option] (https://github.com/BioMachinesLab/drones/wiki/Hostapd-Configuration-Option-(create-an-access-point))
             * [rc.local Configuration Option](https://github.com/BioMachinesLab/drones/wiki/rc.local-Configuration-(Create-an-AdHoc-network))
         * [DHCP Server Configuration](https://github.com/BioMachinesLab/drones/wiki/DHCP-Server-Configuration)
-    * [Hardware Interfaces, Buses, Initialization Scrips Configurations](about:blank)
+    * Hardware Configurations
         * [Installing Servoblaster](about:blank)
         * [Installing WiringPi](about:blank)
         * [Installing Java and Pi4J](about:blank)
