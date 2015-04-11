@@ -5,8 +5,8 @@
     * Network Configurations
         * [Basic Network Configurations](https://github.com/BioMachinesLab/drones/wiki/Basic-Network-Configurations)
         * Wireless Configurations
-            * [Hostapd Configuration Option] (https://github.com/BioMachinesLab/drones/wiki/Hostapd-Configuration-Option-(create-an-access-point))
-            * [rc.local Configuration Option](https://github.com/BioMachinesLab/drones/wiki/rc.local-Configuration-(Create-an-AdHoc-network))
+            * [Hostapd Option] (https://github.com/BioMachinesLab/drones/wiki/Hostapd-Configuration-Option-(create-an-access-point))
+            * [rc.local Option](https://github.com/BioMachinesLab/drones/wiki/rc.local-Configuration-(Create-an-AdHoc-network))
         * [DHCP Server Configuration](https://github.com/BioMachinesLab/drones/wiki/DHCP-Server-Configuration)
     * Hardware Configurations
         * [Installing Servoblaster](https://github.com/BioMachinesLab/drones/wiki/Installing-Servoblaster)
