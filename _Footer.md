@@ -6,11 +6,13 @@ Land-based and air-based swarm robotics systems have been subjected to an extens
 
 The control system for our aquatic drone is based on the RaspberryPi and open source electronics. This project is beeing developed at [BioMachines Lab](http://biomachineslab.com), [ISCTE-IUL](http://iscte-iul.pt), and [Instituto de Telecomunicações](http://www.it.pt).
 
-On the current prototype, identified with as Prototype V, we already equipped it with the control and propelling hardware, so we were able to test the developed software and hardware in a controlled environment. Currently this control system is composed by an RaspberryPi running a Raspian linux distribution, a high-gain wireless dongle to allow communications with remote control system, a GPS receiver and a triple axis magnetometer. The motors, which connect to a shaft with propellers, are controlled by electronic speed controller (ESC's) which receive their control signal from the RaspberryPi. All this system is then powered by two sets of LiPo batteries, one for controll and communications pruposes and the other (with a higher capacity) for the propulsion systems.
+On the current prototype, identified with as Prototype VI, we already equipped it with the control and propelling hardware, so we were able to test the developed software and hardware in a controlled environment. Currently this control system is composed by an RaspberryPi running a Raspian linux distribution, a high-gain wireless dongle to allow communications with remote control system, a GPS receiver and a triple axis magnetometer. The motors, which connect to a shaft with propellers, are controlled by electronic speed controller (ESC's) which receive their control signal from the RaspberryPi. All this system is then powered by two sets of LiPo batteries, one for controll and communications pruposes and the other (with a higher capacity) for the propulsion systems.
 
-In this repository, you can find our code that runs both on the RaspberryPi for the drone's autonomous control, and on a remote computer for monitoring or sending commands. More information can be found at [http://biomachineslab.com](http://biomachineslab.com).
+In this repository, you can find two different configurations the RaspberryPi control system: one for the RaspberryPi deployed on aquatic drone's, and a second deployed on the terrestrial version of the drones, consisting on a Thymio II [Thymio II Webpage](https://aseba.wikidot.com/en:thymio) controlled by a RaspberryPi.
+In both cases the systems is complemented by a remote console running on computer, used for monitoring purpose or sending commands. More information can be found at [http://biomachineslab.com](http://biomachineslab.com).
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/U68stGztNWA" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=U68stGztNWA" target="_blank">
+<img src="http://img.youtube.com/vi/U68stGztNWA/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 <wiki:video url="http://www.youtube.com/watch?v=U68stGztNWA"/>
-
 <wiki:video url="http://www.youtube.com/watch?v=2bq_40mxUCY"/>
