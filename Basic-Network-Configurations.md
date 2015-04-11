@@ -1,0 +1,49 @@
+**1** - Disable IPv6 *(Run _sudo -i_ command first or you won't be able to run the following commands successfully. Run _exit_ command at the end)*:
+```sh
+echo "blacklist ipv6" >> /etc/modprobe.d/raspi-blacklist.conf
+sed -i "/::/s%^%#%g" /etc/hosts
+```
+You can test if IPv6 is enabled by runing _netstat -tunlp |grep p6 |wc -l_ command after reboot. If the output is other than 0, then IPv6 is enable.
+
+**2** - Configure network interfaces by putting the following content in _/etc/network/interfaces_ file (replacing the existent content):
+```sh
+auto lo
+
+iface lo inet loopback
+
+allow-hotplug eth0
+iface eth0 inet static
+        address 10.40.50.243
+        netmask 255.255.255.0
+        gateway 10.40.50.1
+
+allow-hotplug wlan0
+iface wlan0 inet static
+        address 192.168.3.1
+        netmask 255.255.255.0
+
+iface default inet dhcp
+```
+
+**3** - Replace the content of _/etc/hosts_ with the following:
+```sh
+127.0.0.1       localhost
+
+10.40.50.243    biomachinesdrone
+192.168.3.1     biomachinesdrone
+```
+
+**4** - Add the following server name's IP to /etc/resolv.conf file (the last three entries are ISCTE-IUL DNS servers that we use on eth0 connection, so external user do not need to add them):
+```sh
+domain biomachineswlan
+search biomachineswlan
+nameserver 192.168.3.1
+nameserver 10.10.20.4
+nameserver 10.19.90.11
+nameserver 193.136.188.249
+```
+
+**5** - As wisely suggested by Adafruit in [https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/install-software#extra-removing-wpa-supplicant here], run the following command:
+```sh
+sudo mv /usr/share/dbus-1/system-services/fi.epitest.hostap.WPASupplicant.service ~/
+```
