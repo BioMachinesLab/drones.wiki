@@ -1,6 +1,6 @@
 * [Home](https://github.com/BioMachinesLab/drones/wiki)
 * [Aquatic Drone Configurations](https://github.com/BioMachinesLab/drones/wiki/About-Aquatic-Drone-RaspberryPi-Configurations)
-    * [Initial Configurations](https://github.com/BioMachinesLab/drones/wiki/RaspberryPi-Configuration)
+    * [Initial Configurations](https://github.com/BioMachinesLab/drones/wiki/Aquatic-Drone's-Initial-Configurations)
     * [SSH Server Configurations](about:blank)
     * [Network Configurations](about:blank)
         * [Basic Network Configurations](about:blank)
