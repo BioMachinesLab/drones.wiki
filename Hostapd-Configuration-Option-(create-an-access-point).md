@@ -1,5 +1,5 @@
 **1** - If not installed yet (on initial configurations), install _hostapd_. Then, create file _/etc/hostapd/hostapd.conf_ and put inside the following:
-*TO-DO: verificar outros parâmetros existentes e ver se conseguimos configurar o beacon*
+**TO-DO: verificar outros parâmetros existentes e ver se conseguimos configurar o beacon**
 ```sh
 interface=wlan0
 driver=nl80211
