@@ -1,7 +1,7 @@
 * [Home](https://github.com/BioMachinesLab/drones/wiki)
 * [Aquatic Drone Configurations](https://github.com/BioMachinesLab/drones/wiki/About-Aquatic-Drone-RaspberryPi-Configurations)
     * [Initial Configurations](https://github.com/BioMachinesLab/drones/wiki/Aquatic-Drone's-Initial-Configurations)
-    * [SSH Server Configurations](about:blank)
+    * [SSH Server Configurations](https://github.com/BioMachinesLab/drones/wiki/SSH-Server-Configuration)
     * [Network Configurations](about:blank)
         * [Basic Network Configurations](about:blank)
             * [Hostapd Configuration Option (create an access point)](about:blank)
