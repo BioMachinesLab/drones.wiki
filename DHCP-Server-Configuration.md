@@ -39,9 +39,8 @@ local7.*                        /var/log/isc-dhcpd-server.log
 sudo update-rc.d -f isc-dhcp-server remove
 ```
 
-**6** - Finally make the DCHP server initialization permanent on boot, adding _service isc-dhcp-server start_ to _/etc/rc.local_ file (after the command regardind _hostapd_). The file should end up like this:
+**6** - **[DEPRECATED]** Finally make the DCHP server initialization permanent on boot, adding _service isc-dhcp-server start_ to _/etc/rc.local_ file (after the command regardind _hostapd_). The file should end up like this:
 ```sh
-hostapd -B /etc/hostapd/hostapd.conf
 service isc-dhcp-server start
 
 _IP=$(hostname -I) || true
