@@ -31,7 +31,7 @@ subnet 192.168.3.0 netmask 255.255.255.0 {
 local7.*                        /var/log/isc-dhcpd-server.log
 ```
 
-**4** - To include the DHCP server file on the logrotate, on the bottom of _/etc/logrotate.d/rsyslog_ add _/var/log/isc-dhcpd-server.log_.
+**4** - To include the DHCP server file on the logrotate, on the bottom of _/etc/logrotate.d/rsyslog_ add _/var/log/isc-dhcpd-server.log_
 
 **5** - Remove DHCP from system startup by running the following command (we will start it from rc.local after the network has been initialized):
 
