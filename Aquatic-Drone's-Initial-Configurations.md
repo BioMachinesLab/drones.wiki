@@ -110,7 +110,7 @@ kern.*                          -/var/log/kern.log
 /var/log/debug
 ```
 
-**10** - In order to decrease log growth and increase boot velocity, change the system loglevel to 4 (KERN_WARNING) by addind _ loglevel=4_ on _/boot/cmdline.txt_, after _rootfstype=ext4_.
+**10** - In order to decrease log growth and increase boot velocity, change the system loglevel to 4 (KERN_WARNING) by addind _loglevel=4_ on _/boot/cmdline.txt_, after _rootfstype=ext4_.
 
 ### Reference
 * [Setting up the r.Pi](https://rcptr.wordpress.com/2014/03/01/setting-up-rpi/)
