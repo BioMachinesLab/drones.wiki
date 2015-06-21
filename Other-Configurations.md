@@ -26,7 +26,7 @@ w # uptime information and who is logged in
 echo ""
 ```
 You can also remove the _Message of The Day_ (that present information about Debian GNU license) by deleting the content of _/etc/motd_.
-Finally, you can add extra information on the local console editing the content of _/etc/issue_ file ([this website](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/logon.html) contains more information about this).
+Finally, you can add extra information on the local console by editing the content of _/etc/issue_ file ([this website](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/logon.html) contains more information about this).
 
 * To display colors on _bash_ when using _root_ user account, add the following lines to the bottom of _/root/.bashrc_:
 ```sh
