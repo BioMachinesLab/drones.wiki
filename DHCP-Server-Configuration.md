@@ -19,7 +19,8 @@ authoritative;
 log-facility local7;
 
 subnet 192.168.3.0 netmask 255.255.255.0 {
-        range 192.168.3.100 192.168.3.200;
+range 192.168.3.100 192.168.3.200;
+option routers 192.168.3.254;
 }
 ```
 
@@ -37,18 +38,6 @@ local7.*                        /var/log/isc-dhcpd-server.log
 
 ```sh
 sudo update-rc.d -f isc-dhcp-server remove
-```
-
-**6** - **[DEPRECATED]** Finally make the DCHP server initialization permanent on boot, adding _service isc-dhcp-server start_ to _/etc/rc.local_ file (after the command regardind _hostapd_). The file should end up like this:
-```sh
-service isc-dhcp-server start
-
-_IP=$(hostname -I) || true
-if [ "$_IP" ]; then
-  printf "\nMy IP address is %s\n" "$_IP"
-fi
-
-exit 0
 ```
 
 ### Reference
