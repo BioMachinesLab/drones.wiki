@@ -19,8 +19,8 @@ authoritative;
 log-facility local7;
 
 subnet 192.168.3.0 netmask 255.255.255.0 {
-range 192.168.3.100 192.168.3.200;
-option routers 192.168.3.254;
+    range 192.168.3.100 192.168.3.200;
+    option routers 192.168.3.254;
 }
 ```
 
