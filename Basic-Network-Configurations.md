@@ -23,19 +23,19 @@ iface wlan0 inet manual
 iface default inet dhcp
 ```
 
-**3** - Replace the content of _/etc/hosts_ with the following:
+**3** - Replace the content of _/etc/hosts_ with the following, considering that where is XX you should put the number of the drone:
 ```sh
 127.0.0.1       localhost
 
-10.40.50.243    biomachinesdrone
-192.168.3.1     biomachinesdrone
+10.40.50.243    biomachines-**XX**
+192.168.3.**XX**     biomachines-**XX**
 ```
 
 **4** - Add the following server name's IP to /etc/resolv.conf file (the last three entries are ISCTE-IUL DNS servers that we use on eth0 connection, so external user do not need to add them):
 ```sh
 domain biomachineswlan
 search biomachineswlan
-nameserver 192.168.3.1
+nameserver 192.168.3.254
 nameserver 10.10.20.4
 nameserver 10.19.90.11
 nameserver 193.136.188.249
