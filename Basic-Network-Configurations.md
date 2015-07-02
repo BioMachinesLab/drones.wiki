@@ -27,8 +27,8 @@ iface default inet dhcp
 ```sh
 127.0.0.1       localhost
 
-10.40.50.243    biomachines-**XX**
-192.168.3.**XX**     biomachines-**XX**
+10.40.50.243    biomachines-XX
+192.168.3.XX     biomachines-XX
 ```
 
 **4** - Add the following server name's IP to /etc/resolv.conf file (the last three entries are ISCTE-IUL DNS servers that we use on eth0 connection, so external user do not need to add them):
