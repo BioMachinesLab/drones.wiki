@@ -1,4 +1,4 @@
-In order to configure the ad-hoc network, add the following to _/etc/rc.local_:
+In order to configure the ad-hoc network, add the following to the beginning of _/etc/rc.local_:
 ```sh
 # Variables
 CHANNEL=1
