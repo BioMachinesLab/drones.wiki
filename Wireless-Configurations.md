@@ -27,4 +27,4 @@ createAdHocNetwork
 Pay atention that the IP address should be changed, in case you have multiple drones connected to the same ad-hoc.
 
 ### Reference
-* [Connect To Wifi or create an encrypted](http://lcdev.dk/2012/11/18/raspberry-pi-tutorial-connect-to-wifi-or-create-an-encrypted-dhcp-enabled-ad-hoc-network-as-fallback/)
+* [Connect to Wifi or create an encrypted network](http://lcdev.dk/2012/11/18/raspberry-pi-tutorial-connect-to-wifi-or-create-an-encrypted-dhcp-enabled-ad-hoc-network-as-fallback/)
