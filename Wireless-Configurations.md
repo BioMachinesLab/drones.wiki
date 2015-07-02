@@ -25,3 +25,5 @@ printf "[rc.local] Entering script.....\n"
 createAdHocNetwork
 ```
 Pay atention that the IP address should be changed, in case you have multiple drones connected to the same ad-hoc.
+
+http://lcdev.dk/2012/11/18/raspberry-pi-tutorial-connect-to-wifi-or-create-an-encrypted-dhcp-enabled-ad-hoc-network-as-fallback/
