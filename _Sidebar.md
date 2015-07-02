@@ -4,7 +4,7 @@
     * [SSH Server Configurations](https://github.com/BioMachinesLab/drones/wiki/SSH-Server-Configuration)
     * Network Configurations
         * [Basic Network Configurations](https://github.com/BioMachinesLab/drones/wiki/Basic-Network-Configurations)
-        * [Wireless Configurations](https://github.com/BioMachinesLab/drones/wiki/rc.local-Configuration-(Create-an-AdHoc-network))
+        * [Wireless Configurations](https://github.com/BioMachinesLab/drones/wiki/Wireless-Configurations)
         * [DHCP Server Configuration](https://github.com/BioMachinesLab/drones/wiki/DHCP-Server-Configuration)
     * Hardware Configurations
         * [Installing Servoblaster](https://github.com/BioMachinesLab/drones/wiki/Installing-Servoblaster)
