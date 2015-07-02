@@ -40,6 +40,9 @@ local7.*                        /var/log/isc-dhcpd-server.log
 sudo update-rc.d -f isc-dhcp-server remove
 ```
 
+**6** - Finally make the DCHP server initialization permanent on boot, adding _service isc-dhcp-server start_ to _/etc/rc.local_ file (after the command regarding ad-hoc configuration).
+
+
 ### Reference
 * [Man Page](http://manpages.ubuntu.com/manpages/precise/man5/interfaces.5.html /etc/network/interfaces)
 * [WiFi access point with Raspberry Pi](http://itsacleanmachine.blogspot.pt/2013/02/wifi-access-point-with-raspberry-pi.html)
