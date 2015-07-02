@@ -40,7 +40,7 @@ local7.*                        /var/log/isc-dhcpd-server.log
 sudo update-rc.d -f isc-dhcp-server remove
 ```
 
-**6** - Finally make the DCHP server initialization permanent on boot, adding _service isc-dhcp-server start_ to _/etc/rc.local_ file (after the command regarding ad-hoc configuration).
+**6** - Finally make the DCHP server initialization permanent on boot, adding _service isc-dhcp-server start_ to _/etc/rc.local_ file (after the commands regarding ad-hoc configuration).
 
 
 ### Reference
