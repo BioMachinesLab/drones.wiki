@@ -15,7 +15,7 @@ allow-hotplug eth0
 iface eth0 inet static
 	address 10.40.50.243
 	netmask 255.255.255.0
-        gateway 10.40.50.1
+	gateway 10.40.50.1
 
 allow-hotplug wlan0
 iface wlan0 inet manual
