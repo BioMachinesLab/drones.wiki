@@ -1,29 +1,27 @@
-**1** - If you prefer to use an ad-hoc network, the configuration get much simpler than the previously presented one. For that purpose, add the following to _/etc/rc.local_:
+In order to configure the ad-hoc network, add the following to _/etc/rc.local_:
 ```sh
-echo "\nReconfiguring WLAN0 & DHCP Server"
+# Variables
+CHANNEL=1
+PASSWORD="barco"
+IP_ADDR="192.168.3.1"
+ESSID="biomachineslab"
 
-ifconfig wlan0 192.168.3.3 netmask 255.255.255.0
-service isc-dhcp-server start
-ifconfig wlan0 down;iwconfig wlan0 essid biomachines-02 mode ad-hoc;ifconfig wlan0 up
-ifconfig wlan0 down;iwconfig wlan0 essid biomachines-02 mode ad-hoc;ifconfig wlan0 up
-ifconfig wlan0 192.168.3.3 netmask 255.255.255.0
+# Functions
+createAdHocNetwork(){
+    printf "[rc.local] Creating ad-hoc network.... "
+    ifconfig wlan0 down
+    iwconfig wlan0 mode ad-hoc
+    iwconfig wlan0 key s:$PASSWORD	#WEP key
+    iwconfig wlan0 essid $ESSID		#SSID
+    iwconfig wlan0 channel $CHANNEL
+    ifconfig wlan0 up
+    ifconfig wlan0 $IP_ADDR netmask 255.255.255.0
+    printf "Ad-hoc network created\n"
+}
+
+# Print the IP address
+printf "[rc.local] Entering script.....\n"
+
+createAdHocNetwork
 ```
 Pay atention that the IP address should be changed, in case you have multiple drones connected to the same ad-hoc.
-
-**2** - Change the _/etc/network/interfaces_ content to match the following:
-```sh
-auto lo
-
-iface lo inet loopback
-
-allow-hotplug eth0
-iface eth0 inet static
-	address 10.40.50.243
-        netmask 255.255.255.0
-        gateway 10.40.50.1
-	
-allow-hotplug wlan0
-iface wlan0 inet manual
-
-iface default inet dhcp
-```
