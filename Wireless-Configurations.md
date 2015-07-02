@@ -1,9 +1,9 @@
-In order to configure the ad-hoc network, add the following to the beginning of _/etc/rc.local_:
+In order to configure the ad-hoc network, add the following to the beginning of _/etc/rc.local_, substituting XX by the drone's number:
 ```sh
 # Variables
 CHANNEL=1
-PASSWORD="barco"
-IP_ADDR="192.168.3.1"
+PASSWORD="barco"	# 5 character length password
+IP_ADDR="192.168.3.XX"
 ESSID="biomachineslab"
 
 # Functions
