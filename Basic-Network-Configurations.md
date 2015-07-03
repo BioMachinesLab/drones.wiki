@@ -17,7 +17,6 @@ iface eth0 inet static
 	address 10.40.50.243
 	netmask 255.255.255.0
 	gateway 10.40.50.1
-	dns-nameservers 10.19.90.11
 
 allow-hotplug wlan0
 iface wlan0 inet manual
@@ -25,7 +24,7 @@ iface wlan0 inet manual
 iface default inet dhcp
 ```
 
-**3** - Replace the content of _/etc/hosts_ with the following, considering that where is XX you should put the number of the drone:
+**3** - Replace the content of _/etc/hosts_ with the following, considering that where is XX you should put the number of the drone (the second IP address should be equal to the one that you configured on bullet point 2):
 ```sh
 127.0.0.1       localhost
 
