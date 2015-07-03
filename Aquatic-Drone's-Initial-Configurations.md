@@ -26,7 +26,7 @@ cd ~ && rm -rf python_games
 
 **4** - Install needed applications:
 ```sh
-sudo apt-get update && sudo apt-get install -y screen isc-dhcp-server deborphan sysv-rc-conf i2c-tools hostapd
+sudo apt-get update && sudo apt-get install -y screen isc-dhcp-server deborphan i2c-tools
 ```
 
 **5** - [**DEPRECATED STEP**] Remove unnecessary applications (go make a mug of coffee, this will take awhile....):
