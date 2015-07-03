@@ -4,6 +4,3 @@
  * Add _UseDNS no_ on the end of the file
 
 **2** - Create the _authorized_keys file_ (using _mkdir ~/.ssh/ && touch ~/.ssh/authorized_keys_) and put your SSH public key in the file.
-
-### Reference
-* [What is the point of SSHD UsedDNS](http://unix.stackexchange.com/questions/56941/what-is-the-point-of-sshd-usedns-option)
