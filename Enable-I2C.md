@@ -11,7 +11,7 @@ On file _/etc/modprobe.d/raspi-blacklist.conf_ you should comment (in case they 
 #blacklist i2c-bcm2708
 ```
 
-When using an Linux OS with 3.18 kernel or higher, add the following lines to the end of _/boot/config.txt_:
+When using an Linux OS with 3.18 kernel or higher (you can check the version using _uname -r_ command), add the following lines to the end of _/boot/config.txt_:
 ```sh
 dtparam=i2c1=on
 dtparam=i2c_arm=on
