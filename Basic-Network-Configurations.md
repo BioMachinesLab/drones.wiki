@@ -32,7 +32,7 @@ iface default inet dhcp
 192.168.3.XX    biomachines-XX
 ```
 
-**4** - Add the following server name's IP to /etc/resolv.conf file (the last three entries are ISCTE-IUL DNS servers that we use on eth0 connection, so external user do not need to add them):
+**4** - Add the following server name's IP to /etc/resolv.conf file (the last two entries are ISCTE-IUL DNS servers that we use on _eth0_ connection, so non-ISCTE-IUL users do not need to add them):
 ```sh
 domain biomachineswlan
 search biomachineswlan
