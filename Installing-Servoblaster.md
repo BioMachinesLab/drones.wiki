@@ -1,6 +1,6 @@
 **1** - The Servoblaster script to download and install depends on the hardware version that you use. Please follow the instructions that better fit yours.
 
-**1a** - Rapsberry Pi A/A+/B/B+
+>**1a** - Rapsberry Pi A/A+/B/B+
 In order to install servoblaster, you need to run first clone the project from github and compile the packages:
 ```sh
 mkdir -p ~/scripts/c && cd ~/scripts/c
@@ -9,7 +9,7 @@ mv PiBits/ServoBlaster/ . && rm -rf PiBits
 cd ServoBlaster/user
 ```
 
-**1b** - Raspberry Pi 2
+>**1b** - Raspberry Pi 2
 In order to install Servoblaster on Raspberry Pi 2, download [this](https://www.raspberrypi.org/forums/download/file.php?id=9292) version of the servoblaster provided by _Richard G. Hirst_ in [here](https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=99115&start=47). You can do it directly on raspberry by running the following commands:
 ```sh
 cd ~/scripts/c
@@ -29,7 +29,7 @@ echo 1=150 > /dev/servoblaster
 echo 2=150 > /dev/servoblaster
 ```
 
-## Reference
-[ServoBlaster GitHub Project](https://github.com/richardghirst/PiBits/tree/master/ServoBlaster)
-[How to Download PHP Source from the Terminal with Wget](http://www.howtogeek.com/194160/how-to-download-php-source-from-the-terminal-with-wget/)
-[HowTo: Unpack .tgz File On Linux](http://www.cyberciti.biz/faq/unpack-tgz-linux-command-line/)
+### Reference
+* [ServoBlaster GitHub Project](https://github.com/richardghirst/PiBits/tree/master/ServoBlaster)
+* [How to Download PHP Source from the Terminal with Wget](http://www.howtogeek.com/194160/how-to-download-php-source-from-the-terminal-with-wget/)
+* [HowTo: Unpack .tgz File On Linux](http://www.cyberciti.biz/faq/unpack-tgz-linux-command-line/)
