@@ -4,7 +4,7 @@
  * Locale en_US.UTF-8 UTF-8
  * Time zone: Europe > Lisbon
  * Keyboard Layout: choose _Generic 105-keys (intl) PC_>_Other_>_Portuguese_>_Portuguese_ (or change _GB_ to _PT_ in _/etc/default/keyboard_ file, using vi, nano, vim or any other kind of editor - *do not forget sudo!*)
-* Overclock set to High (950MHz ARM option for Raspberry 1/B or 1000MHz Raspberry 2 option for Raspberry 2)
+* Overclock set to High (_High_ option for Raspberry B/B+ and _PI2_ option for Raspberry 2)
 * Advanced Options
  * Set the desired hostname (_biomachinesdrone_ in our case)
  * Enable SSH server
