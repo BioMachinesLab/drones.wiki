@@ -13,6 +13,6 @@ sudo make install
 
 To initiate the system with servoblaster out value in ESC's central position, add the following to _/etc/rc.local_ (right before _exit 0_):
 ```sh
-echo 0=150 > /dev/servoblaster
 echo 1=150 > /dev/servoblaster
+echo 2=150 > /dev/servoblaster
 ```
