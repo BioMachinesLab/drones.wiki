@@ -5,7 +5,7 @@ sed -i "/::/s%^%#%g" /etc/hosts
 ```
 You can test if IPv6 is enabled by runing _netstat -tunlp |grep p6 |wc -l_ command after reboot. If the output is other than 0, then IPv6 is enable.
 
-**2** - Configure network interfaces by putting the following content in _/etc/network/interfaces_ file (replacing the existent content):
+**2** - Configure network interfaces by putting the following content in _/etc/network/interfaces_ file, replacing the existent content (the entries regarding _eth0_ are specific to ISCTE-IUL network, so they may need to be changed for non-ISCTE-IUL situations):
 ```sh
 auto lo
 
@@ -17,6 +17,7 @@ iface eth0 inet static
 	address 10.40.50.243
 	netmask 255.255.255.0
 	gateway 10.40.50.1
+        dns-nameservers 10.19.90.11
 
 allow-hotplug wlan0
 iface wlan0 inet manual
@@ -32,7 +33,7 @@ iface default inet dhcp
 192.168.3.XX    biomachines-XX
 ```
 
-**4** - Add the following server name's IP to /etc/resolv.conf file (the last entry is ISCTE-IUL DNS server that we use on _eth0_ connection, so non-ISCTE-IUL users do not need to add it):
+**4** - **[DEPRECATED]** Add the following server name's IP to /etc/resolv.conf file (the last entry is ISCTE-IUL DNS server that we use on _eth0_ connection, so non-ISCTE-IUL users do not need to add it):
 ```sh
 domain biomachineswlan
 search biomachineswlan
