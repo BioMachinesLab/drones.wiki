@@ -6,7 +6,7 @@
  * Keyboard Layout: choose _Generic 105-keys (intl) PC_>_Other_>_Portuguese_>_Portuguese_ (or change _GB_ to _PT_ in _/etc/default/keyboard_ file, using vi, nano, vim or any other kind of editor - *do not forget sudo!*)
 * Overclock set to High (_High_ option for Raspberry B/B+ and _PI2_ option for Raspberry 2)
 * Advanced Options
- * Set the desired hostname (_biomachinesdrone_ in our case)
+ * Set the desired hostname (_biomachines-XX_ in our case, where XX is the drone's number)
  * Enable SSH server
  * Configure only 16MB of memory for the GPU (memory split)
  * Enable loading of I2C kernel module on boot
