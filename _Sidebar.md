@@ -7,6 +7,7 @@
         * [Wireless Configurations](https://github.com/BioMachinesLab/drones/wiki/Wireless-Configurations)
         * [DHCP Server Configuration](https://github.com/BioMachinesLab/drones/wiki/DHCP-Server-Configuration)
     * Hardware Configurations
+        * [Enabling One Wire](https://github.com/BioMachinesLab/drones/wiki/Enabling-One-Wire)
         * [Installing Servoblaster](https://github.com/BioMachinesLab/drones/wiki/Installing-Servoblaster)
         * [Installing WiringPi](https://github.com/BioMachinesLab/drones/wiki/Installing-WiringPi)
         * [Installing Java and Pi4J](https://github.com/BioMachinesLab/drones/wiki/Installing-Java-and-Pi4J)
