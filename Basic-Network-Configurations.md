@@ -32,13 +32,12 @@ iface default inet dhcp
 192.168.3.XX    biomachines-XX
 ```
 
-**4** - Add the following server name's IP to /etc/resolv.conf file (the last three entries are ISCTE-IUL DNS servers that we use on _eth0_ connection, so non-ISCTE-IUL users do not need to add them):
+**4** - Add the following server name's IP to /etc/resolv.conf file (the last entry is ISCTE-IUL DNS server that we use on _eth0_ connection, so non-ISCTE-IUL users do not need to add it):
 ```sh
 domain biomachineswlan
 search biomachineswlan
 nameserver 192.168.3.254
 nameserver 10.19.90.11
-nameserver 193.136.188.249
 ```
 
 **5** - As wisely suggested by Adafruit in [here](https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/install-software#extra-removing-wpa-supplicant), run the following command:
