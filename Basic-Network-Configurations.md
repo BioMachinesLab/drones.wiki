@@ -17,7 +17,7 @@ iface eth0 inet static
 	address 10.40.50.243
 	netmask 255.255.255.0
 	gateway 10.40.50.1
-        dns-nameservers 10.19.90.11
+	dns-nameservers 10.19.90.11
 
 allow-hotplug wlan0
 iface wlan0 inet manual
