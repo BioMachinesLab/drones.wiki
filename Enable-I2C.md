@@ -5,13 +5,13 @@ i2c-bcm2708
 i2c-dev
 ```
 
-On file _/etc/modprobe.d/raspi-blacklist.conf_ you should comment (in case they already exists) or add the following lines:
+On file _/etc/modprobe.d/raspi-blacklist.conf_ you should comment (in case they exist) the following lines:
 ```sh
 #blacklist spi-bcm2708
 #blacklist i2c-bcm2708
 ```
 
-When using an Linux OS with 3.18 kernel or higher (you can check the version using _uname -r_ command), add the following lines to the end of _/boot/config.txt_:
+When using an Linux OS with 3.18 kernel or higher (you can check the version using _uname -r_ command), add the following lines (or uncomment them, in case they already exist) to _/boot/config.txt_:
 ```sh
 dtparam=i2c1=on
 dtparam=i2c_arm=on
