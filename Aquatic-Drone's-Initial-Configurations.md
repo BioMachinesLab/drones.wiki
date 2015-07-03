@@ -17,6 +17,7 @@
 LANGUAGE=en_US:en
 LC_ALL=en_US.UTF-8
 ```
+And if keyboard layout is not in correct, edit _/etc/default/keyboard_, changing _XKBLAYOUT="gb"_to _XKBLAYOUT="pt"_.
 
 **3** - Delete unnecessary files:
 ```sh
