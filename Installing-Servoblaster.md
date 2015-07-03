@@ -1,4 +1,4 @@
-In order to install servoblaster, you need to run first clone the project from github and compile the packages (if using the Raspberry Pi 2, download [this](http://93.93.128.176/forums/download/file.php?id=9292&sid=220f2a07e1812da06ed24b37c5482a1e) version of the servoblaster instead, provided by _rgh_ in [here](http://93.93.128.176/forums/viewtopic.php?f=28&t=99115&p=689859). Just put the folder inside _~/scripts/c_ and ignore this step):
+In order to install servoblaster, you need to run first clone the project from github and compile the packages (if using the Raspberry Pi 2, download [this](https://www.raspberrypi.org/forums/download/file.php?id=9292) version of the servoblaster instead, provided by _Richard G. Hirst_ in [here](https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=99115&start=47). Just put the folder inside _~/scripts/c_ and ignore this step):
 ```sh
 mkdir -p ~/scripts/c && cd ~/scripts/c
 git clone https://github.com/richardghirst/PiBits
