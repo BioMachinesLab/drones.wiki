@@ -1,4 +1,5 @@
 **1** - The Servoblaster script to download and install depends on the hardware version that you use. Please follow the instructions that better fit yours.
+
 **1a** - Rapsberry Pi A/A+/B/B+
 In order to install servoblaster, you need to run first clone the project from github and compile the packages:
 ```sh
