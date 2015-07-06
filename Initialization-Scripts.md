@@ -9,11 +9,3 @@ echo "Starting shutdown button deamon...."
 #/home/pi/scripts/c/SystemStatusAndHaltHook
 ```
 
-### Reference
-
-* [Servoblaster Readme](https://github.com/richardghirst/PiBits/blob/master/ServoBlaster/README.txt)
-* [WiringPi Installation](http://wiringpi.com/download-and-install/)
-* [RPI Java JDK Instalation](http://elinux.org/RPi_Java_JDK_Installation)
-* [Pi4J Page](http://pi4j.com/)
-* [JavaDoc](http://pi4j.com/apidocs/index.html Pi4J)
-* [Configuring I2C](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
