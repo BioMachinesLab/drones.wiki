@@ -6,3 +6,6 @@ cd wiringPi
 git pull origin
 ./build
 ```
+
+### Reference
+* [WiringPi Installation](http://wiringpi.com/download-and-install/)
