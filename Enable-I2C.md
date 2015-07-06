@@ -18,3 +18,6 @@ dtparam=i2c_arm=on
 ```
 
 Last, reboot the system (_sudo reboot_), and if everything was correctly configures, you should be able to test I2C bus by using _sudo i2cdetect -y 1_ command (which lists the devices on I2C bus, if any is connected).
+
+### Reference
+* [Configuring I2C](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
