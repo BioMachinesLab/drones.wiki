@@ -9,7 +9,7 @@ w1-gpio
 w1-therm
 ```
 
-[DEPRECATED STEP] After rebooting, you have to run the following commands, to conclude One Wire configuration:
+**[DEPRECATED STEP]** After rebooting, you have to run the following commands, to conclude One Wire configuration:
 ```sh
 sudo modprobe w1-gpio
 sudo modprobe w1-therm
