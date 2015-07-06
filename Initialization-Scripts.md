@@ -1,6 +1,4 @@
-
-**TO-DO: missing information about the system initialization script - status led**
-
+In order to provide a visual report of the system status to the drone's operators, we connected two LED's to the 
 rc.local
 ```sh
 #/home/pi/scripts/shell/print_wlan0_status.sh
