@@ -10,3 +10,8 @@ Installation of Pi4J is as simple as:
 ```sh
 curl -s get.pi4j.com | sudo bash
 ```
+
+### Reference
+* [RPI Java JDK Instalation](http://elinux.org/RPi_Java_JDK_Installation)
+* [Pi4J Page](http://pi4j.com/)
+* [JavaDoc](http://pi4j.com/apidocs/index.html Pi4J)
