@@ -31,5 +31,6 @@ echo 2=150 > /dev/servoblaster
 
 ### Reference
 * [ServoBlaster GitHub Project](https://github.com/richardghirst/PiBits/tree/master/ServoBlaster)
+* [Servoblaster Readme](https://github.com/richardghirst/PiBits/blob/master/ServoBlaster/README.txt)
 * [How to Download PHP Source from the Terminal with Wget](http://www.howtogeek.com/194160/how-to-download-php-source-from-the-terminal-with-wget/)
 * [HowTo: Unpack .tgz File On Linux](http://www.cyberciti.biz/faq/unpack-tgz-linux-command-line/)
