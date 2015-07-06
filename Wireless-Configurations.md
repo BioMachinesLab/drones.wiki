@@ -20,6 +20,7 @@ createAdHocNetwork(){
 }
 
 # Script
+printf "[rc.local] Running script.....\n"
 createAdHocNetwork
 ```
 Pay atention that the IP address should be changed, in case you have multiple drones connected to the same ad-hoc.
