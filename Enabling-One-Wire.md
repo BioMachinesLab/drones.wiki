@@ -3,7 +3,13 @@ As explained by Adafruit (see the link bellow on Reference), to enable One Wire 
 dtoverlay=w1-gpio
 ``` 
 
-After rebooting, you have to run the following commands, to conclude One Wire configuration:
+In order to the needed modules to be loaded on boot time, add the following lines to file _/etc/modules_:
+```sh
+w1-gpio
+w1-therm
+```
+
+[DEPRECATED STEP] After rebooting, you have to run the following commands, to conclude One Wire configuration:
 ```sh
 sudo modprobe w1-gpio
 sudo modprobe w1-therm
