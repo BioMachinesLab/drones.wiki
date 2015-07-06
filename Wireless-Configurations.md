@@ -19,9 +19,7 @@ createAdHocNetwork(){
     printf "Ad-hoc network created\n"
 }
 
-# Print the IP address
-printf "[rc.local] Entering script.....\n"
-
+# Script
 createAdHocNetwork
 ```
 Pay atention that the IP address should be changed, in case you have multiple drones connected to the same ad-hoc.
