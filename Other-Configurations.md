@@ -15,8 +15,7 @@ if [ -d "$HOME/bin" ] ; then
 fi
 
 echo ""
-echo -e '\E[33;40m'"\033[1mSystem Uptime Information and Who is logged in:\033[0m
-"
+echo -e '\E[33;40m'"\033[1mSystem Uptime Information and Who is logged in:\033[0m"
 w # uptime information and who is logged in
 
 #echo ""
