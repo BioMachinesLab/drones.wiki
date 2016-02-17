@@ -5,7 +5,6 @@
     * Network Configurations
         * [Basic Network Configurations](https://github.com/BioMachinesLab/drones/wiki/Basic-Network-Configurations)
         * [Wireless Configurations](https://github.com/BioMachinesLab/drones/wiki/Wireless-Configurations)
-        * [DHCP Server Configuration](https://github.com/BioMachinesLab/drones/wiki/DHCP-Server-Configuration)
     * Hardware Configurations
         * [Enabling One Wire](https://github.com/BioMachinesLab/drones/wiki/Enabling-One-Wire)
         * [Installing Servoblaster](https://github.com/BioMachinesLab/drones/wiki/Installing-Servoblaster)
