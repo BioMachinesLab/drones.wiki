@@ -1,4 +1,4 @@
-In order to configure the ad-hoc network, create the following shell script in /home/pi/src/initNetworkScript.sh, substituting XX by the drone's number (don't forget to set executable flag with ```sh chmod +x /home/pi/src/initNetworkScript.sh```):
+In order to configure the ad-hoc network, create the following shell script in /home/pi/src/initNetworkScript.sh, substituting XX by the drone's number (don't forget to set executable flag with ```chmod +x /home/pi/src/initNetworkScript.sh```):
 ```sh
 # Variables
 CHANNEL=7
