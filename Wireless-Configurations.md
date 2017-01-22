@@ -1,4 +1,4 @@
-In order to configure the ad-hoc network, add the following to the beginning of _/etc/rc.local_, substituting XX by the drone's number:
+In order to configure the ad-hoc network, create the following shell script in /home/pi/src/initNetworkScript.sh, substituting XX by the drone's number:
 ```sh
 # Variables
 CHANNEL=7
@@ -22,6 +22,8 @@ createAdHocNetwork(){
 # Script
 printf "[rc.local] Running script.....\n"
 createAdHocNetwork
+
+exit 0
 ```
 Pay atention that the IP address should be changed, in case you have multiple drones connected to the same ad-hoc.
 
