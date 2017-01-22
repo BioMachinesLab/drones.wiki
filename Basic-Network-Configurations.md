@@ -20,6 +20,8 @@ iface eth0 inet static
 
 allow-hotplug wlan0
 iface wlan0 inet manual
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+post-up /home/pi/src/initNetworkScript.sh
 
 iface default inet dhcp
 ```
